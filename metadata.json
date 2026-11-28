@@ -1,0 +1,8 @@
+{
+  "name": "SarunenaLK",
+  "description": "Sri Lanka's National Smart Agricultural Operating System - connecting farmers, officers, and the public with smart tools and real-time agricultural intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

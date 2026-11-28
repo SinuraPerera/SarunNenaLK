@@ -1,2 +1,0 @@
-# .kbas
-zxs z
